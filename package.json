@@ -1,6 +1,6 @@
 {
   "name": "bog_techradar_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221163619",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$bog_techradar_app",
     "$bog_techradar",
@@ -224,9 +228,5 @@
     "$mol_dom_parse",
     "$mol_offline_install",
     "$mol_offline"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
