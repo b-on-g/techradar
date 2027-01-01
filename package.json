@@ -1,6 +1,6 @@
 {
   "name": "bog_techradar_app",
-  "version": "0.0.20261231150259",
+  "version": "0.0.20270101153333",
   "exports": {
     "node": {
       "import": "./node.mjs",
